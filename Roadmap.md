@@ -1,7 +1,7 @@
 This is an overview of the roadmap for the tool-bar package. As this is a privately and community driven package, the roadmap is subject to changes.
 
 ### [Milestone v0.1.x](https://github.com/suda/tool-bar/milestones/v0.1.x)
-* See changelog: https://github.com/suda/tool-bar/blob/master/CHANGELOG.md
+* See [changelog](https://github.com/suda/tool-bar/blob/master/CHANGELOG.md).
 
 ### [Milestone v0.2.x](https://github.com/suda/tool-bar/milestones/v0.2.x)
 * Write some specs (needed _if_ this package ever gets supported by [Atom team](https://github.com/atom)).
