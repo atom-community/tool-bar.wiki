@@ -4,7 +4,7 @@ This is an overview of the roadmap for the tool-bar package. As this is a privat
 * See [changelog](https://github.com/suda/tool-bar/blob/master/CHANGELOG.md).
 
 ### [Milestone v0.2.x](https://github.com/suda/tool-bar/milestones/v0.2.x)
-* Write some specs (needed _if_ this package ever gets supported by [Atom team](https://github.com/atom)).
+* Write some specs.
 * Deprecate [old API](https://github.com/suda/tool-bar/blob/master/lib/tool-bar.coffee#L34-L59).
 
 ### [Milestone v0.3.x](https://github.com/suda/tool-bar/milestones/v0.3.x)
