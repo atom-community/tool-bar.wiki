@@ -5,7 +5,7 @@ This is an overview of the roadmap for the tool-bar package. As this is a privat
 
 ### [Milestone v0.2.x](https://github.com/suda/tool-bar/milestones/v0.2.x)
 * Write some specs. See [PR#63](https://github.com/suda/tool-bar/pull/63)
-* Remove [deprecated API](https://github.com/suda/tool-bar/blob/master/lib/tool-bar.coffee#L34-L59).
+* Remove [deprecated API](https://github.com/suda/tool-bar/blob/master/lib/tool-bar.coffee#L34-L59). Issue [#64](https://github.com/suda/tool-bar/issues/64).
 
 ### [Milestone v0.3.x](https://github.com/suda/tool-bar/milestones/v0.3.x)
 * Allow different actions with meta keys (<kbd>shift</kbd>, <kbd>alt</kbd>, etc) pressed. Issue [#44](https://github.com/suda/tool-bar/issues/44).
