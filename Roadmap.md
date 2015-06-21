@@ -1,6 +1,9 @@
 This is an overview of the roadmap for the tool-bar package. As this is a privately and community driven package, the roadmap is subject to changes.
 
 ### [Milestone v0.1.x](https://github.com/suda/tool-bar/milestones/v0.1.x)
+* See [changelog](https://github.com/suda/tool-bar/blob/master/CHANGELOG.md). 
+
+### [Milestone v0.1.5+](https://github.com/suda/tool-bar/milestones/v0.1.x)
 * Write some specs. See [PR#63](https://github.com/suda/tool-bar/pull/63)
 * Remove [deprecated API](https://github.com/suda/tool-bar/blob/master/lib/tool-bar.coffee#L34-L59). Issue [#64](https://github.com/suda/tool-bar/issues/64).
 
